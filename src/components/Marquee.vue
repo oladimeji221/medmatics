@@ -20,7 +20,7 @@ defineProps({ items: Array, reverse: Boolean })
 .mq__track { display: inline-flex; animation: mq 42s linear infinite; }
 .mq--rev .mq__track { animation-direction: reverse; }
 .mq:hover .mq__track { animation-play-state: paused; }
-.mq__item { display: inline-flex; align-items: center; gap: 40px; padding-right: 40px; font-family: var(--f-display); font-size: clamp(36px, 5vw, 72px); letter-spacing: -.02em; line-height: 1; }
+.mq__item { display: inline-flex; align-items: center; gap: 40px; padding-right: 40px; font-family: var(--f-display); font-size: clamp(28px, 4vw, 58px); letter-spacing: -.03em; font-weight: 800; line-height: 1; }
 .mq__item svg { width: 22px; height: 22px; color: var(--orange); flex-shrink: 0; }
 @keyframes mq { to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .mq__track { animation: none; } }

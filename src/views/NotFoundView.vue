@@ -15,5 +15,5 @@ import Icon from '../components/Icon.vue'
 <style scoped>
 .nf { min-height: 90vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 160px var(--gutter) 80px; gap: 26px; }
 .nf__mark { width: 120px; }
-.nf h1 { font-size: clamp(44px, 6vw, 88px); }
+.nf h1 { font-size: clamp(36px, 5vw, 72px); }
 </style>

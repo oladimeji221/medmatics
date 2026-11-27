@@ -86,7 +86,7 @@ const line = computed(() => Math.min(1, Math.max(0, (pp.value - 0.25) / 0.45)))
 .pillar + .pillar { border-top: 1px solid var(--line); }
 .pillar--rev .pillar__img { order: 2; }
 .pillar__img { aspect-ratio: 5 / 4; }
-.pillar__no { display: block; font-family: var(--f-display); font-style: italic; font-size: clamp(60px, 7vw, 110px); line-height: 1; color: var(--orange); margin-bottom: 20px; }
+.pillar__no { display: block; font-family: var(--f-display); font-size: clamp(54px, 6vw, 92px); line-height: 1; font-weight: 900; letter-spacing: -.05em; color: var(--orange); margin-bottom: 20px; }
 .pillar .lead { margin-top: 26px; }
 .pillar__pts { list-style: none; padding: 0; margin: 34px 0 0; border-top: 1px solid var(--line); }
 .pillar__pts li { position: relative; padding: 16px 0 16px 34px; border-bottom: 1px solid var(--line); font-weight: 500; }

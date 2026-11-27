@@ -42,7 +42,7 @@ onMounted(() => {
 .pre__inner { text-align: center; transition: opacity .5s, transform 1s var(--ease-in-out); }
 .pre--out .pre__inner { opacity: 0; transform: translateY(-60px); }
 .pre__mark { width: 96px; margin: 0 auto 34px; }
-.pre__line { overflow: hidden; margin: 0; font-family: var(--f-display); font-style: italic; font-weight: 300; font-size: clamp(18px, 2vw, 24px); color: rgba(255,255,255,.85); }
+.pre__line { overflow: hidden; margin: 0; font-family: var(--f-display); font-weight: 600; font-size: clamp(16px, 1.6vw, 20px); color: rgba(255,255,255,.85); }
 .pre__line span { display: inline-block; transform: translateY(110%); animation: up 1s var(--ease) 1.1s forwards; }
 @keyframes up { to { transform: none; } }
 </style>

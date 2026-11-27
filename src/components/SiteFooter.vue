@@ -64,7 +64,7 @@ const toTop = () => window.scrollTo({ top: 0, behavior: 'smooth' })
 .ft__mark { position: absolute; right: -140px; top: -120px; width: 560px; opacity: .05; pointer-events: none; animation: spin 90s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 .ft__top { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; flex-wrap: wrap; padding-bottom: clamp(60px, 8vw, 110px); border-bottom: 1px solid var(--line-light); }
-.ft__title { font-size: clamp(40px, 6vw, 92px); max-width: 13ch; color: #fff; }
+.ft__title { font-size: clamp(32px, 5vw, 76px); max-width: 14ch; color: #fff; }
 .ft__cta { display: flex; gap: 12px; flex-wrap: wrap; }
 .ft__grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; padding: 70px 0; }
 .ft__brand img { width: 190px; margin-bottom: 24px; }

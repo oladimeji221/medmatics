@@ -63,8 +63,8 @@ const set = (i) => {
 .pl__row { position: relative; display: grid; grid-template-columns: 64px 1fr 54px; gap: 24px; align-items: start; padding: 34px 0; border-bottom: 1px solid var(--line); }
 .pl__row::before { content: ''; position: absolute; left: 0; right: 0; bottom: -1px; height: 1.5px; background: var(--orange); transform: scaleX(0); transform-origin: left; transition: transform .8s var(--ease); }
 .pl__row.is-active::before { transform: scaleX(1); }
-.pl__no { font-family: var(--f-display); font-style: italic; color: var(--orange); font-size: 20px; padding-top: 10px; }
-.pl__title { font-size: clamp(28px, 3vw, 44px); color: rgba(13, 23, 38, .38); transition: color .5s var(--ease), transform .6s var(--ease); }
+.pl__no { font-family: var(--f-display); color: var(--orange); font-size: 15px; font-weight: 700; padding-top: 10px; }
+.pl__title { font-size: clamp(22px, 2.4vw, 34px); font-weight: 800; color: rgba(13, 23, 38, .38); transition: color .5s var(--ease), transform .6s var(--ease); }
 .pl__row.is-active .pl__title { color: var(--ink); transform: translateX(10px); }
 .pl__text { margin: 12px 0 0; max-width: 46ch; color: var(--ink-2); font-size: 16px; opacity: .55; transition: opacity .5s, transform .6s var(--ease); }
 .pl__row.is-active .pl__text { opacity: 1; transform: translateX(10px); }
@@ -85,8 +85,8 @@ const set = (i) => {
 .pl__frame::after { content: ''; position: absolute; inset: 0; z-index: 3; background: linear-gradient(180deg, transparent 55%, rgba(5,36,69,.8)); pointer-events: none; }
 .pl__cap { position: absolute; left: 28px; right: 28px; bottom: 24px; z-index: 4; display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; color: #fff; }
 .pl__count { font-size: 13px; letter-spacing: .1em; color: rgba(255,255,255,.7); }
-.pl__count b { font-family: var(--f-display); font-style: italic; font-weight: 400; font-size: 34px; color: #fff; letter-spacing: 0; margin-right: 2px; }
-.pl__cap-t { font-family: var(--f-display); font-size: 22px; text-align: right; }
+.pl__count b { font-family: var(--f-display); font-weight: 800; font-size: 30px; color: #fff; letter-spacing: 0; margin-right: 2px; }
+.pl__cap-t { font-family: var(--f-display); font-size: 18px; font-weight: 700; text-align: right; }
 .cap-enter-active, .cap-leave-active { transition: opacity .35s, transform .45s var(--ease); }
 .cap-enter-from { opacity: 0; transform: translateY(14px); }
 .cap-leave-to { opacity: 0; transform: translateY(-10px); }

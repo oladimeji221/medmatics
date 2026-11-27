@@ -8,7 +8,7 @@ import BarsReveal from '../components/BarsReveal.vue'
 import Marquee from '../components/Marquee.vue'
 import CtaBand from '../components/CtaBand.vue'
 import { photos, pillars, places } from '../data'
-import HeroSlider from '../components/HeroSlider.vue'
+import HeroOrbit from '../components/HeroOrbit.vue'
 
 // draggable photo strip
 const strip = ref(null)
@@ -40,7 +40,7 @@ const ways = [
 
 <template>
   <div class="home">
-    <HeroSlider />
+    <HeroOrbit />
 
     <!-- ============ STATEMENT ============ -->
     <section class="section statement">
@@ -190,8 +190,8 @@ const ways = [
 .place__img img { transition: transform 1.4s var(--ease), filter .8s; filter: saturate(.85); }
 .place:hover .place__img img { transform: scale(1.06); filter: saturate(1.05); }
 .place__meta { display: flex; gap: 18px; padding-top: 22px; }
-.place__no { font-family: var(--f-display); font-style: italic; color: var(--orange); font-size: 18px; padding-top: 4px; }
-.place h3 { font-size: 24px; }
+.place__no { font-family: var(--f-display); color: var(--orange); font-size: 18px; padding-top: 4px; }
+.place h3 { font-size: 20px; }
 .place p { display: flex; align-items: center; gap: 6px; margin: 8px 0 0; font-size: 14px; color: var(--muted); }
 .place p svg { width: 15px; height: 15px; color: var(--orange); }
 
@@ -200,7 +200,7 @@ const ways = [
 @keyframes spin { to { transform: rotate(360deg); } }
 .belief__mark { position: absolute; left: -200px; bottom: -220px; width: 620px; opacity: .06; animation: spin 120s linear infinite reverse; }
 .belief__img { aspect-ratio: 4 / 5; max-height: 720px; }
-.belief__q { margin: 0 0 44px; font-family: var(--f-display); font-size: clamp(28px, 3.2vw, 46px); line-height: 1.18; letter-spacing: -.015em; font-weight: 350; position: relative; }
+.belief__q { margin: 0 0 44px; font-family: var(--f-display); font-weight: 700; font-size: clamp(24px, 2.6vw, 38px); line-height: 1.18; letter-spacing: -.015em; font-weight: 350; position: relative; }
 .belief__q em { color: #ffb08f; }
 .belief__qm { position: absolute; left: -.55em; top: -.15em; font-size: 2.2em; color: var(--orange); line-height: 1; }
 
@@ -213,7 +213,7 @@ const ways = [
 .strip__item img { width: auto; height: 100%; max-width: none; user-select: none; transition: transform 1.2s var(--ease); }
 .strip__item:hover img { transform: scale(1.04); }
 .strip__item figcaption { display: flex; gap: 12px; padding-top: 14px; font-size: 14px; font-weight: 500; color: var(--ink-2); }
-.strip__item figcaption span { color: var(--orange); font-family: var(--f-display); font-style: italic; }
+.strip__item figcaption span { color: var(--orange); font-family: var(--f-display); }
 .strip__hint { margin-top: 24px; font-size: 13px; color: var(--muted); letter-spacing: .06em; }
 
 /* ---------- ways ---------- */
@@ -225,7 +225,7 @@ const ways = [
 .way:hover::before { clip-path: circle(150% at 40px 40px); }
 .way__icon { width: 56px; height: 56px; border-radius: 50%; background: var(--orange); color: #fff; display: grid; place-items: center; margin-bottom: auto; }
 .way__icon svg { width: 24px; height: 24px; }
-.way h3 { font-size: 40px; margin: 60px 0 16px; }
+.way h3 { font-size: 32px; margin: 60px 0 16px; }
 .way p { color: var(--ink-2); font-size: 16px; transition: color .6s; }
 .way:hover p { color: rgba(255,255,255,.78); }
 .way__more { display: inline-flex; gap: 10px; align-items: center; font-weight: 600; font-size: 14px; margin-top: 10px; }

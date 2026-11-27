@@ -67,7 +67,7 @@ onBeforeUnmount(() => { window.removeEventListener('keydown', key); document.bod
 .tile img { width: 100%; transition: transform 1.2s var(--ease); }
 .tile:hover img { transform: scale(1.05); }
 .tile__cap { display: flex; gap: 12px; padding-top: 12px; font-size: 14px; color: var(--ink-2); }
-.tile__cap span { font-family: var(--f-display); font-style: italic; color: var(--orange); }
+.tile__cap span { font-family: var(--f-display); color: var(--orange); }
 
 .lb { position: fixed; inset: 0; z-index: 9300; background: rgba(5, 20, 38, .96); display: grid; grid-template-columns: 80px 1fr 80px; align-items: center; padding: 40px 10px; }
 .lb__fig { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 18px; min-width: 0; }

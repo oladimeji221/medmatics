@@ -32,6 +32,6 @@ const shift = computed(() => ({ transform: `translateY(${(p.value - 0.5) * -80}p
 .cta__bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(5,36,69,.95) 0%, rgba(5,36,69,.75) 50%, rgba(5,36,69,.35) 100%); }
 .cta__in { position: relative; }
 .cta .eyebrow { color: #fff; }
-.cta h2 { font-size: clamp(42px, 6.2vw, 100px); max-width: 15ch; }
+.cta h2 { font-size: clamp(34px, 5.2vw, 80px); max-width: 16ch; }
 .cta__btns { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 48px; }
 </style>

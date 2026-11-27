@@ -110,13 +110,13 @@ const values = [
 .story__a { aspect-ratio: 4 / 3; }
 .story__b { position: absolute; right: -6%; bottom: 0; width: 42%; aspect-ratio: 3 / 4; border: 8px solid var(--paper); }
 .story__text { margin-top: 36px; color: var(--ink-2); }
-.story__text p:first-child::first-letter { font-family: var(--f-display); float: left; font-size: 78px; line-height: .8; padding: 8px 12px 0 0; color: var(--orange); }
+.story__text p:first-child::first-letter { font-family: var(--f-display); float: left; font-size: 64px; font-weight: 900; line-height: .85; padding: 8px 12px 0 0; color: var(--orange); }
 
 .mvp__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
 .mvp__item { padding: 10px 40px 10px 0; border-left: 1px solid var(--line-light); padding-left: 40px; }
 .mvp__item:first-child { border-left: 0; padding-left: 0; }
 .mvp__k { display: block; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: #ffb08f; font-weight: 700; margin-bottom: 26px; }
-.mvp__item p { font-family: var(--f-display); font-size: clamp(22px, 2vw, 28px); line-height: 1.3; font-weight: 350; margin: 0; }
+.mvp__item p { font-family: var(--f-display); font-size: clamp(18px, 1.6vw, 22px); line-height: 1.45; font-weight: 600; margin: 0; }
 
 .values__grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: clamp(40px, 7vw, 120px); align-items: start; }
 .values__side { position: sticky; top: 120px; }
@@ -124,8 +124,8 @@ const values = [
 .values__list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
 .values__list li { display: grid; grid-template-columns: 70px 1fr; gap: 20px; padding: 40px 0; border-bottom: 1px solid var(--line); transition: padding .6s var(--ease); }
 .values__list li:hover { padding-left: 14px; }
-.values__n { font-family: var(--f-display); font-style: italic; color: var(--orange); font-size: 20px; }
-.values__list h3 { font-size: clamp(30px, 3vw, 44px); margin-bottom: 12px; }
+.values__n { font-family: var(--f-display); color: var(--orange); font-size: 20px; }
+.values__list h3 { font-size: clamp(24px, 2.4vw, 34px); font-weight: 800; margin-bottom: 12px; }
 .values__list p { margin: 0; color: var(--ink-2); max-width: 50ch; }
 
 .conv__btns { margin-top: 50px; }

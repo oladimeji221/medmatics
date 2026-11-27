@@ -21,10 +21,10 @@ const isHi = (w) => props.highlight.includes(w.replace(/[^\w’'-]/g, '').toLowe
 </template>
 
 <style scoped>
-.sw { font-family: var(--f-display); font-size: clamp(30px, 4.1vw, 62px); line-height: 1.14; letter-spacing: -0.02em; font-weight: 350; margin: 0; }
+.sw { font-family: var(--f-display); font-size: clamp(24px, 3.3vw, 50px); line-height: 1.2; letter-spacing: -0.03em; font-weight: 700; margin: 0; }
 .sw__w { color: rgba(13, 23, 38, 0.14); transition: color .5s var(--ease); }
 .sw__w.on { color: var(--ink); }
-.sw__w.on.hi { color: var(--orange); font-style: italic; }
+.sw__w.on.hi { color: var(--orange); }
 .dark .sw__w { color: rgba(255,255,255,.14); }
 .dark .sw__w.on { color: #fff; }
 @media (prefers-reduced-motion: reduce) { .sw__w { color: var(--ink); } }

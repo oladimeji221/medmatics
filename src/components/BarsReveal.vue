@@ -69,8 +69,8 @@ const t2 = computed(() => {
 .br__bar i { display: block; width: 100%; height: 100%; background: var(--navy); will-change: transform; }
 .br__bar:nth-child(even) i { background: var(--navy-700); }
 .br__text { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; pointer-events: none; }
-.br__text h2 { grid-area: 1 / 1; color: #fff; font-size: clamp(44px, 7.5vw, 120px); max-width: 14ch; }
-.br__t1 { font-style: italic; font-weight: 300; }
+.br__text h2 { grid-area: 1 / 1; color: #fff; font-size: clamp(36px, 6vw, 96px); max-width: 15ch; }
+.br__t1 { font-weight: 800; }
 .br__small { display: block; font-family: var(--f-body); font-size: 13px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--orange); margin-bottom: 26px; }
 .br__t2 :deep(em) { color: var(--orange); }
 .br__hint { position: absolute; left: 50%; bottom: 34px; transform: translateX(-50%); font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: rgba(255,255,255,.7); padding-bottom: 46px; }

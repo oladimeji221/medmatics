@@ -16,8 +16,8 @@
   --line: rgba(13, 23, 38, 0.12);
   --line-light: rgba(255, 255, 255, 0.16);
 
-  --f-display: 'Fraunces', Georgia, 'Times New Roman', serif;
-  --f-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --f-display: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+  --f-body: 'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
 
   --wrap: 1320px;
   --gutter: clamp(20px, 4vw, 56px);
@@ -35,8 +35,8 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: var(--f-body);
-  font-size: 17px;
-  line-height: 1.65;
+  font-size: 16px;
+  line-height: 1.7;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
@@ -72,16 +72,16 @@ body::after {
 /* ---------- type ---------- */
 .display, h1, h2, h3 {
   font-family: var(--f-display);
-  font-weight: 400;
-  font-variation-settings: 'opsz' 144;
-  letter-spacing: -0.025em;
-  line-height: 1.02;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
   margin: 0;
 }
-h1, .h1 { font-size: clamp(46px, 7.6vw, 118px); }
-h2, .h2 { font-size: clamp(36px, 5vw, 76px); line-height: 1.04; }
-h3, .h3 { font-size: clamp(24px, 2.2vw, 32px); line-height: 1.15; letter-spacing: -0.015em; }
-em, .it { font-style: italic; font-weight: 300; }
+h1, .h1 { font-size: clamp(38px, 6.2vw, 94px); }
+h2, .h2 { font-size: clamp(30px, 4.2vw, 62px); line-height: 1.08; }
+h3, .h3 { font-size: clamp(20px, 1.8vw, 26px); line-height: 1.2; letter-spacing: -0.02em; font-weight: 700; }
+em, .it { font-style: normal; }
+h1 em, h2 em, .h1 em, .h2 em, .display em { color: var(--orange); }
 .accent { color: var(--orange); }
 p { margin: 0 0 1em; }
 
@@ -99,7 +99,7 @@ p { margin: 0 0 1em; }
 .eyebrow::before { content: ''; width: 28px; height: 2px; background: var(--orange); }
 .dark .eyebrow, .navy .eyebrow { color: #fff; }
 
-.lead { font-size: clamp(18px, 1.5vw, 21px); line-height: 1.6; color: var(--ink-2); max-width: 46ch; }
+.lead { font-size: clamp(16px, 1.3vw, 19px); line-height: 1.6; color: var(--ink-2); max-width: 46ch; }
 .dark .lead, .navy .lead { color: rgba(233, 238, 245, 0.78); }
 
 /* ---------- buttons ---------- */

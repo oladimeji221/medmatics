@@ -114,10 +114,10 @@ watch(() => route.path, () => { open.value = false })
 .mm { position: fixed; inset: 0; z-index: 1; background: var(--navy-900); color: #fff; clip-path: circle(0 at calc(100% - 48px) 48px); transition: clip-path .9s var(--ease-in-out); visibility: hidden; }
 .is-open .mm { clip-path: circle(150% at calc(100% - 48px) 48px); visibility: visible; }
 .mm__inner { height: 100%; display: flex; flex-direction: column; justify-content: space-between; padding-top: 130px; padding-bottom: 40px; }
-.mm__link { display: block; overflow: hidden; font-family: var(--f-display); font-size: clamp(40px, 10vw, 64px); line-height: 1.15; letter-spacing: -.02em; }
+.mm__link { display: block; overflow: hidden; font-family: var(--f-display); font-size: clamp(34px, 9vw, 52px); line-height: 1.2; letter-spacing: -.03em; font-weight: 800; }
 .mm__link span { display: inline-block; transform: translateY(105%); transition: transform .8s var(--ease); }
 .is-open .mm__link span { transform: none; transition-delay: calc(.3s + var(--i) * .06s); }
-.mm__link.router-link-exact-active span { color: var(--orange); font-style: italic; }
+.mm__link.router-link-exact-active span { color: var(--orange); }
 .mm__foot { display: flex; flex-wrap: wrap; gap: 16px 28px; font-size: 15px; color: rgba(255,255,255,.75); opacity: 0; transition: opacity .6s .7s; }
 .is-open .mm__foot { opacity: 1; }
 .mm__foot a { display: inline-flex; align-items: center; gap: 10px; }

@@ -107,7 +107,7 @@ section[id] { scroll-margin-top: 0; }
 .give__btns { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 40px; }
 .give__list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-light); }
 .give__list li { display: grid; grid-template-columns: 56px 1fr; gap: 16px; padding: 30px 0; border-bottom: 1px solid var(--line-light); }
-.give__list li > span { font-family: var(--f-display); font-style: italic; color: #ffb08f; font-size: 18px; }
+.give__list li > span { font-family: var(--f-display); color: #ffb08f; font-size: 18px; }
 .give__list h3 { font-size: 26px; margin-bottom: 8px; }
 .give__list p { margin: 0; color: rgba(255,255,255,.72); font-size: 15px; }
 
@@ -116,7 +116,7 @@ section[id] { scroll-margin-top: 0; }
 .roles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
 .role { padding: 34px 28px; background: #fff; border-radius: 4px; transition: transform .6s var(--ease), box-shadow .6s var(--ease); }
 .role:hover { transform: translateY(-8px); box-shadow: 0 30px 50px -30px rgba(5,36,69,.35); }
-.role__n { font-family: var(--f-display); font-style: italic; color: var(--orange); }
+.role__n { font-family: var(--f-display); color: var(--orange); }
 .role h3 { font-size: 24px; margin: 30px 0 12px; }
 .role p { margin: 0; color: var(--ink-2); font-size: 15px; }
 .vol__form { display: grid; grid-template-columns: 1fr 1.6fr; gap: 60px; margin-top: clamp(70px, 9vw, 120px); padding-top: 60px; border-top: 1px solid var(--line); }

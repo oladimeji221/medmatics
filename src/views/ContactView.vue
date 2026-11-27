@@ -49,7 +49,7 @@ import { contact } from '../data'
 .cc__i svg { width: 22px; height: 22px; }
 .cc small { display: block; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-weight: 700; transition: color .5s; }
 .cc:hover small { color: inherit; opacity: .7; }
-.cc strong { font-family: var(--f-display); font-weight: 400; font-size: 22px; letter-spacing: -.01em; }
+.cc strong { font-family: var(--f-display); font-weight: 700; font-size: 18px; letter-spacing: -.01em; }
 .cc__go { width: 20px; height: 20px; margin-left: auto; flex-shrink: 0; }
 .contact__form { background: #fff; padding: clamp(30px, 5vw, 60px); border-radius: 4px; }
 .contact__form h2 { margin-bottom: 36px; }
