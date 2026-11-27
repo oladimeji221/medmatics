@@ -1,0 +1,7 @@
+# Send every unknown path to index.html so Vue Router history mode works on Apache/XAMPP
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . index.html [L]
+</IfModule>
