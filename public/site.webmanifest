@@ -1,0 +1,14 @@
+{
+  "name": "Medmatics Prisons Initiative",
+  "short_name": "Medmatics",
+  "description": "Supporting, empowering and restoring hope to children and young people in correctional facilities in Nigeria.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F5F1E8",
+  "theme_color": "#0B4A88",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

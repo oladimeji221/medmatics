@@ -2,6 +2,7 @@
 import PageHero from '../components/PageHero.vue'
 import Icon from '../components/Icon.vue'
 import WhatsAppForm from '../components/WhatsAppForm.vue'
+import BankCard from '../components/BankCard.vue'
 import { contact } from '../data'
 </script>
 
@@ -30,6 +31,7 @@ import { contact } from '../data'
             <span class="cc__i"><Icon name="pin" /></span>
             <span><small>Where we work</small><strong>Correctional facilities across Nigeria</strong></span>
           </div>
+          <div v-reveal="220"><BankCard compact /></div>
         </aside>
         <div class="contact__form" v-reveal="120">
           <h2 class="h3">Send us a message</h2>

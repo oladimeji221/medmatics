@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
-    "build:xampp": "VITE_BASE=/medmatics/dist/ vite build",
+    "build": "vite build && node scripts/seo-build.mjs",
+    "build:xampp": "VITE_BASE=/medmatics/dist/ vite build && node scripts/seo-build.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

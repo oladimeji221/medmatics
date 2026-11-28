@@ -19,7 +19,7 @@ const shift = computed(() => ({ transform: `translateY(${(p.value - 0.5) * -80}p
       </h2>
       <div class="cta__btns" v-reveal="200">
         <router-link to="/get-involved#give" class="btn btn--orange">Give today <Icon /></router-link>
-        <router-link to="/get-involved#volunteer" class="btn btn--light">Become a volunteer <Icon /></router-link>
+        <router-link to="/volunteer" class="btn btn--light">Become a volunteer <Icon /></router-link>
       </div>
     </div>
   </section>

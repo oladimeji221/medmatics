@@ -2,7 +2,7 @@
 import logoWhite from '../assets/brand/logo-white.png'
 import LogoMark from './LogoMark.vue'
 import Icon from './Icon.vue'
-import { contact } from '../data'
+import { contact, bank } from '../data'
 const year = new Date().getFullYear()
 const toTop = () => window.scrollTo({ top: 0, behavior: 'smooth' })
 </script>
@@ -36,8 +36,8 @@ const toTop = () => window.scrollTo({ top: 0, behavior: 'smooth' })
         <div>
           <h4>Get involved</h4>
           <ul>
-            <li><router-link to="/get-involved#give">Give</router-link></li>
-            <li><router-link to="/get-involved#volunteer">Volunteer</router-link></li>
+            <li><router-link to="/get-involved#give">Donate</router-link></li>
+            <li><router-link to="/volunteer">Volunteer</router-link></li>
             <li><router-link to="/get-involved#partner">Partner with us</router-link></li>
           </ul>
         </div>
@@ -48,6 +48,8 @@ const toTop = () => window.scrollTo({ top: 0, behavior: 'smooth' })
             <li><a :href="contact.whatsapp" target="_blank" rel="noopener">WhatsApp</a></li>
             <li class="ft__muted">Working across Nigeria</li>
           </ul>
+          <h4 class="ft__h-give">Donate</h4>
+          <p class="ft__bank">{{ bank.bankName }}<br /><b>{{ bank.accountNumber }}</b><br />{{ bank.accountName }}</p>
         </div>
       </div>
 
@@ -74,6 +76,9 @@ const toTop = () => window.scrollTo({ top: 0, behavior: 'smooth' })
 .ft ul a { color: rgba(233,238,245,.85); transition: color .3s; }
 .ft ul a:hover { color: #fff; }
 .ft__muted { color: rgba(233,238,245,.5); }
+.ft__h-give { margin-top: 30px !important; }
+.ft__bank { margin: 0; font-size: 14px; line-height: 1.6; color: rgba(233,238,245,.75); }
+.ft__bank b { color: #fff; font-size: 17px; letter-spacing: .04em; }
 .ft__bottom { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding-top: 28px; border-top: 1px solid var(--line-light); font-size: 13px; color: rgba(233,238,245,.5); }
 .ft__top-btn { display: inline-flex; align-items: center; gap: 8px; color: rgba(233,238,245,.8); }
 .ft__top-btn svg { width: 14px; height: 14px; transform: rotate(-45deg); transition: transform .4s var(--ease); }

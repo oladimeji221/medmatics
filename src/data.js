@@ -20,6 +20,13 @@ export const contact = {
   whatsapp: 'https://wa.me/447858317108',
 }
 
+// Donations — bank transfer
+export const bank = {
+  accountName: 'Medmatics Prisons Initiative',
+  accountNumber: '1017686405',
+  bankName: 'Zenith Bank',
+}
+
 export const photos = {
   teamDuo, abeokutaVisit, signing, sessionWave, chapel, oregunVisit, abeokutaHandover,
   donations, juvenileTeam, volunteersGroup, outreachTeam, teamCelebration,

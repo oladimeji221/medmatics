@@ -1,10 +1,10 @@
 <script setup>
 import PageHero from '../components/PageHero.vue'
 import Icon from '../components/Icon.vue'
-import WhatsAppForm from '../components/WhatsAppForm.vue'
+import BankCard from '../components/BankCard.vue'
 import { photos, contact } from '../data'
 
-const giveMsg = encodeURIComponent('Hello Medmatics Prisons Initiative, I would like to make a donation to support your work. Please share how I can give.')
+const giveMsg = encodeURIComponent('Hello Medmatics Prisons Initiative, I would like to support your work. Can we talk about giving?')
 const partnerMsg = encodeURIComponent('Hello Medmatics Prisons Initiative, I represent an organisation and would like to explore a partnership.')
 
 const supports = [
@@ -39,22 +39,25 @@ const roles = [
 
     <!-- GIVE -->
     <section id="give" class="section navy give">
-      <div class="wrap grid-2 give__grid">
-        <div>
+      <div class="wrap give__grid">
+        <div class="give__intro">
           <p class="eyebrow" v-reveal>01 — Give</p>
           <h2 class="lines" v-reveal:fade><span class="ln"><span>Your gift goes</span></span><span class="ln"><span><em>through the gate.</em></span></span></h2>
-          <p class="lead" v-reveal="100" style="margin-top: 28px">Every donation is put to work for children and young people in correctional facilities. Reach out and we will share how to give, and how your gift will be used.</p>
-          <div class="give__btns" v-reveal="160">
-            <a :href="`${contact.whatsapp}?text=${giveMsg}`" target="_blank" rel="noopener" class="btn btn--orange"><Icon name="whatsapp" /> Give via WhatsApp</a>
-            <a :href="`tel:${contact.tel}`" class="btn btn--light"><Icon name="phone" /> {{ contact.phone }}</a>
-          </div>
+          <p class="lead" v-reveal="100" style="margin-top: 28px">Every donation is put to work for children and young people in correctional facilities. Give directly by bank transfer — any amount makes a difference.</p>
         </div>
-        <ul class="give__list">
-          <li v-for="(s, i) in supports" :key="s.t" v-reveal="i * 80">
-            <span>0{{ i + 1 }}</span>
-            <div><h3>{{ s.t }}</h3><p>{{ s.d }}</p></div>
-          </li>
-        </ul>
+        <div class="give__card" v-reveal="150">
+          <BankCard />
+          <p class="give__alt">Prefer to talk first, or give in kind (food, toiletries, books)? <a :href="`${contact.whatsapp}?text=${giveMsg}`" target="_blank" rel="noopener">Message us</a> or call <a :href="`tel:${contact.tel}`">{{ contact.phone }}</a>.</p>
+        </div>
+        <div class="give__uses">
+          <p class="give__uses-h" v-reveal>What your gift supports</p>
+          <ul class="give__list">
+            <li v-for="(s, i) in supports" :key="s.t" v-reveal="i * 80">
+              <span>0{{ i + 1 }}</span>
+              <div><h3>{{ s.t }}</h3><p>{{ s.d }}</p></div>
+            </li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -75,12 +78,12 @@ const roles = [
             <p>{{ r.d }}</p>
           </article>
         </div>
-        <div class="vol__form">
+        <div class="vol__cta" v-reveal>
           <div>
-            <h3 class="h3" v-reveal>Register your interest</h3>
-            <p v-reveal="80">Tell us a little about yourself and we will be in touch about upcoming visits and training.</p>
+            <h3 class="h3">Ready to join us?</h3>
+            <p>Complete our short volunteer application — about 3 minutes. We’ll be in touch about next steps, training and upcoming visits.</p>
           </div>
-          <div v-reveal="120"><WhatsAppForm topic="Volunteering" submit-label="Send my interest" /></div>
+          <router-link to="/volunteer" class="btn btn--orange">Apply to volunteer <Icon /></router-link>
         </div>
       </div>
     </section>
@@ -103,12 +106,18 @@ const roles = [
 <style scoped>
 .jump { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 44px; }
 section[id] { scroll-margin-top: 0; }
-.give__grid { align-items: start; }
-.give__btns { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 40px; }
-.give__list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-light); }
-.give__list li { display: grid; grid-template-columns: 56px 1fr; gap: 16px; padding: 30px 0; border-bottom: 1px solid var(--line-light); }
-.give__list li > span { font-family: var(--f-display); color: #ffb08f; font-size: 18px; }
-.give__list h3 { font-size: 26px; margin-bottom: 8px; }
+.give__grid { display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "intro card" "uses card"; gap: 0 clamp(40px, 6vw, 100px); align-items: start; }
+.give__intro { grid-area: intro; }
+.give__card { grid-area: card; }
+.give__uses { grid-area: uses; }
+.give__uses-h { margin: 44px 0 0; font-size: 12px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: #ffb08f; }
+.give__card { position: sticky; top: 110px; }
+.give__alt { margin: 20px 4px 0; font-size: 14px; color: rgba(255,255,255,.75); }
+.give__alt a { color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.give__list { list-style: none; margin: 18px 0 0; padding: 0; border-top: 1px solid var(--line-light); }
+.give__list li { display: grid; grid-template-columns: 48px 1fr; gap: 14px; padding: 22px 0; border-bottom: 1px solid var(--line-light); }
+.give__list li > span { font-family: var(--f-display); font-weight: 700; color: #ffb08f; font-size: 15px; padding-top: 3px; }
+.give__list h3 { font-size: 20px; margin-bottom: 6px; }
 .give__list p { margin: 0; color: rgba(255,255,255,.72); font-size: 15px; }
 
 .vol__head { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: end; margin-bottom: 70px; }
@@ -119,14 +128,16 @@ section[id] { scroll-margin-top: 0; }
 .role__n { font-family: var(--f-display); color: var(--orange); }
 .role h3 { font-size: 24px; margin: 30px 0 12px; }
 .role p { margin: 0; color: var(--ink-2); font-size: 15px; }
-.vol__form { display: grid; grid-template-columns: 1fr 1.6fr; gap: 60px; margin-top: clamp(70px, 9vw, 120px); padding-top: 60px; border-top: 1px solid var(--line); }
-.vol__form p { color: var(--ink-2); margin-top: 14px; }
+.vol__cta { display: flex; align-items: center; justify-content: space-between; gap: 30px; flex-wrap: wrap; margin-top: clamp(50px, 6vw, 80px); padding: clamp(28px, 4vw, 48px); border-radius: 8px; background: var(--navy); color: #fff; }
+.vol__cta p { margin: 10px 0 0; color: rgba(255,255,255,.78); max-width: 56ch; }
 
 .partner__img { aspect-ratio: 16 / 10; }
 
 @media (max-width: 1000px) {
   .roles { grid-template-columns: 1fr 1fr; }
-  .vol__head, .vol__form { grid-template-columns: 1fr; gap: 36px; }
+  .vol__head { grid-template-columns: 1fr; gap: 36px; }
+  .give__grid { grid-template-columns: 1fr; grid-template-areas: "intro" "card" "uses"; }
+  .give__card { position: static; margin-top: 40px; }
 }
 @media (max-width: 560px) { .roles { grid-template-columns: 1fr; } }
 </style>

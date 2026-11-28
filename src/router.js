@@ -1,14 +1,17 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import { transition } from './composables/transition'
+import { applyHead } from './composables/head'
+import { pageByName } from './seo'
 
 const routes = [
-  { path: '/', name: 'home', component: () => import('./views/HomeView.vue'), meta: { title: 'Every young life deserves another chance', darkHero: true } },
-  { path: '/about', name: 'about', component: () => import('./views/AboutView.vue'), meta: { title: 'About us' } },
-  { path: '/our-work', name: 'work', component: () => import('./views/WorkView.vue'), meta: { title: 'Our work' } },
-  { path: '/gallery', name: 'gallery', component: () => import('./views/GalleryView.vue'), meta: { title: 'Gallery' } },
-  { path: '/get-involved', name: 'involved', component: () => import('./views/InvolvedView.vue'), meta: { title: 'Get involved' } },
-  { path: '/contact', name: 'contact', component: () => import('./views/ContactView.vue'), meta: { title: 'Contact' } },
-  { path: '/:pathMatch(.*)*', name: 'notfound', component: () => import('./views/NotFoundView.vue'), meta: { title: 'Page not found' } },
+  { path: '/', name: 'home', component: () => import('./views/HomeView.vue'), meta: { darkHero: true } },
+  { path: '/about', name: 'about', component: () => import('./views/AboutView.vue'), meta: {} },
+  { path: '/our-work', name: 'work', component: () => import('./views/WorkView.vue'), meta: {} },
+  { path: '/gallery', name: 'gallery', component: () => import('./views/GalleryView.vue'), meta: {} },
+  { path: '/get-involved', name: 'involved', component: () => import('./views/InvolvedView.vue'), meta: {} },
+  { path: '/volunteer', name: 'volunteer', component: () => import('./views/VolunteerView.vue'), meta: {} },
+  { path: '/contact', name: 'contact', component: () => import('./views/ContactView.vue'), meta: {} },
+  { path: '/:pathMatch(.*)*', name: 'notfound', component: () => import('./views/NotFoundView.vue'), meta: {} },
 ]
 
 const router = createRouter({
@@ -25,7 +28,7 @@ router.beforeEach(async (to, from) => {
 })
 
 router.afterEach((to) => {
-  document.title = `${to.meta.title} — Medmatics Prisons Initiative`
+  applyHead(pageByName(to.name))
   if (transition.active.value) setTimeout(() => transition.reveal(), 80)
 })
 
